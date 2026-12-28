@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/textAppLabel"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:background="?android:attr/selectableItemBackground"
+    android:ellipsize="end"
+    android:fontFamily="monospace"
+    android:gravity="center_vertical"
+    android:includeFontPadding="false"
+    android:letterSpacing="0.10"
+    android:maxLines="1"
+    android:paddingStart="4dp"
+    android:paddingEnd="4dp"
+    android:textAllCaps="true"
+    android:textColor="#F2F2F2"
+    android:textSize="14sp" />

@@ -1,0 +1,52 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+}
+
+android {
+    namespace 'com.minimal.hudlauncher'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.minimal.hudlauncher"
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName "1.0.0"
+
+        // Pangkas resource bahasa yang tidak terpakai
+        resourceConfigurations += ['en']
+    }
+
+    buildFeatures {
+        buildConfig false
+        viewBinding false
+        compose false
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = '17'
+    }
+}
+
+dependencies {
+    // Tanpa Material, AppCompat, ConstraintLayout, atau Compose.
+    // Hanya RecyclerView standar agar daftar aplikasi tetap ringan & lancar.
+    implementation 'androidx.recyclerview:recyclerview:1.3.2'
+}

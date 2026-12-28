@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android"
+    android:color="#26FFFFFF">
+
+    <!-- Area batas ripple agar tetap tajam mengikuti sudut 2dp -->
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFFFFF" />
+            <corners android:radius="2dp" />
+        </shape>
+    </item>
+
+    <!-- Bingkai garis tipis 1dp tanpa bayangan/blur -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#050505" />
+            <stroke
+                android:width="1dp"
+                android:color="#222222" />
+            <corners android:radius="2dp" />
+        </shape>
+    </item>
+
+</ripple>
